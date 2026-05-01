@@ -1,0 +1,11 @@
+# Core ML / Deep Learning
+tensorflow>=2.13.0
+numpy>=1.24.0
+
+# Utilities (stdlib already covers urllib, re, pickle)
+# No extra dependencies needed for training/inference
+
+# Optional — only needed for the Jupyter notebook variant
+# jupyter
+# matplotlib
+# seaborn
